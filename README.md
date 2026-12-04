@@ -1,4 +1,9 @@
-# Pramaanly
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.svg">
+    <img src="docs/images/logo.svg" alt="Pramaanly" width="300">
+  </picture>
+</h1>
 
 **Open-source compliance automation.** One set of controls mapped to India's DPDP Act, CERT-In and the RBI, SEBI, IRDAI and IFSCA cyber rules, plus ISO 27001, SOC 2, NIST CSF, PCI DSS, GDPR and more. Pramaanly collects and checks the evidence, tracks policies, risks, vendors, training and incidents, and gets you audit-ready.
 

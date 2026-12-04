@@ -37,6 +37,7 @@ import type { Me, Member } from "@/lib/types";
 
 import { SessionProvider } from "./session";
 import { Loading, cx } from "./ui";
+import { LogoMark } from "@/components/logo-mark";
 
 const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME ?? "Pramaanly";
 
@@ -146,7 +147,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   const sidebar = (
     <nav className="flex h-full flex-col bg-ink text-white/80" aria-label="Main">
       <div className="px-5 pb-4 pt-5">
-        <Link href="/dashboard" className="text-[17px] font-bold tracking-[-0.01em] text-white">
+        <Link href="/dashboard" className="flex items-center gap-2 text-[17px] font-bold tracking-[-0.01em] text-white">
+          <LogoMark size={26} tone="white" />
           {APP_NAME}
         </Link>
         {me.memberships.length > 1 ? (
@@ -264,7 +266,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <button onClick={() => setNavOpen(true)} aria-label="Open menu" className="rounded p-1 hover:bg-ink-50">
             <Menu size={20} />
           </button>
-          <span className="font-bold text-ink">{APP_NAME}</span>
+          <span className="flex items-center gap-2 font-bold text-ink"><LogoMark size={22} />{APP_NAME}</span>
         </div>
         <Banners me={me} />
         <main className="mx-auto max-w-[1200px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8">{children}</main>
